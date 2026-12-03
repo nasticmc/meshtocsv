@@ -20,6 +20,24 @@ Two programs are built:
 | `meshtocsv-gui` | GUI with a **Capture** tab and a **Browse / Search** tab        |
 | `meshtocsv`     | Command-line logger for headless use (Raspberry Pi, servers)   |
 
+## Screenshots
+
+**Capture:** live RX log from the companion, with the device info and the
+channels being decoded.
+
+![Capture tab](docs/screenshots/capture.png)
+
+**Browse / Search:** keyword search across all columns.
+
+![Searching the logs](docs/screenshots/search.png)
+
+**Filtering by packet type:** adverts only, with one row's details shown below.
+
+![Advert filter with row details](docs/screenshots/adverts.png)
+
+_These screenshots were taken with the included simulated companion
+(`tools/fake_companion.py`), so the node names and messages are test data._
+
 ## Building
 
 You need Rust 1.88 or newer (install it from <https://rustup.rs>).
